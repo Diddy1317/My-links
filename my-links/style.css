@@ -1,0 +1,63 @@
+body {
+    background-color: #0f172a;
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    text-align: center;
+    width: 100%;
+    max-width: 400px;
+    padding: 20px;
+}
+
+.avatar {
+    width: 100px;
+    height: 100px;
+    background: linear-gradient(45deg, #3b82f6, #8b5cf6);
+    border-radius: 50%;
+    margin: 0 auto 20px;
+}
+
+.links {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.link {
+    text-decoration: none;
+    color: white;
+    padding: 15px;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    background: #1e293b;
+}
+
+.link:hover {
+    background: #334155;
+    transform: translateY(-3px);
+    border-color: #3b82f6;
+}
+
+.link i {
+    margin-right: 10px;
+    /* Отступ между иконкой и текстом */
+    font-size: 1.2rem;
+    /* Можно немного увеличить размер */
+    vertical-align: middle;
+}
+
+.link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* Ваши остальные стили для кнопок */
+}
